@@ -50,3 +50,6 @@ https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/docker_useful
 
 ### Configuring SSL in Fleet
 https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/fleet-server-examples.txt
+
+## Example of Port to Forward to DShield Sensor
+https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/DShield_Sensor_Port_Forwardng_Example.PNG
