@@ -1,3 +1,6 @@
+# Troubleshooting Guides for DShield Sensor, DShield SIEM, Docker & Linux Commands
+https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/Troubleshooting_SIEM_and_Sensor.md
+
 # DShield Sensor Traffic Flow
 https://github.com/bruneaug/DShield-SIEM/blob/main/Troubleshooting/DShield-SIEM-Flow.png
 
